@@ -1,3 +1,5 @@
+
+
 # Clinic Automation Platform
 
 **Process automation · Systems integration · PostgreSQL · n8n**
@@ -19,7 +21,7 @@ I am building this independent, AI-assisted engineering project to explore that 
 
 A quick introduction to how the platform brings together appointments, database-driven business rules, communications and failure handling. The footage illustrates the **architecture and workflows developed in DEV**; it is not a recorded end-to-end live test or a production demonstration.
 
-https://github.com/user-attachments/assets/3b7b9b7e-39dd-4306-8d49-9ca040b63574
+[[https://github.com/user-attachments/assets/3b7b9b7e-39dd-4306-8d49-9ca040b63574]
 
 ![Simplified architecture of Clinic Automation](assets/platform-architecture.svg)
 
