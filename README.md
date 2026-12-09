@@ -85,10 +85,6 @@ I use AI-assisted development to help implement and review code, SQL and n8n wor
 
 My prior work in industrial operations shaped the focus on process consistency, traceability, failure handling and measurable operational improvements. This project is my practical bridge into **automation, business/process analysis and systems integration**.
 
-## Video walkthrough
-
-A **1 min 49 sec** overview video has been prepared, showing the platform's architecture, database responsibilities and workflow areas. It is not yet hosted at a public permanent URL, so this README does not contain a broken or private player link. The [architecture image above](assets/platform-architecture.svg) provides a publicly viewable summary in the meantime.
-
 ## Privacy and portfolio boundaries
 
 This repository intentionally excludes private workflow exports, live endpoints, credentials, patient records and production infrastructure details. Diagrams are simplified and examples are synthetic. No live clinical outcomes, customer adoption figures or production uptime are claimed.
